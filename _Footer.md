@@ -1,0 +1,1 @@
+![Komunitas Git Indonesia](https://avatars1.githubusercontent.com/u/9641652?v=3&s=200)
